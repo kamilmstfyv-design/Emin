@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2b3a55;
+  color: white;
+  padding: 15px 20px;
+}
+
+.dark-btn {
+  padding: 10px 20px;
+  background: #1b2433;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+input {
+  width: 95%;
+  padding: 6px;
+}
+
+.dark-mode {
+  background: #1d1d1d;
+  color: white;
+}
+
+.dark-mode table {
+  background: #2a2a2a;
+}
+
+.dark-mode th, .dark-mode td {
+  border-color: #555;
+}
+
+.dark-mode input {
+  background: #333;
+  color: white;
+}
+
+/* --- Yanıb-sönmə effektləri --- */
+
+.blink-green {
+  animation: greenBlink 0.8s infinite;
+}
+
+.blink-red {
+  animation: redBlink 0.8s infinite;
+}
+
+.blink-yellow {
+  animation: yellowBlink 0.8s infinite;
+}
+
+@keyframes greenBlink {
+  0% { background: #1aff1a; }
+  50% { background: transparent; }
+  100% { background: #1aff1a; }
+}
+
+@keyframes redBlink {
+  0% { background: #ff4d4d; }
+  50% { background: transparent; }
+  100% { background: #ff4d4d; }
+}
+
+@keyframes yellowBlink {
+  0% { background: #fff066; }
+  50% { background: transparent; }
+  100% { background: #fff066; }
+}
